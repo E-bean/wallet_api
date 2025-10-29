@@ -36,9 +36,10 @@ docker-compose exec web python manage.py migrate
 ```
 
 ### API‑эндпоинты
-GET /api/v1/wallets/<uuid>/ — получить баланс кошелька;
 
-POST /api/v1/wallets/<uuid>/operation/ — выполнить операцию (депозит/снятие).
+GET /api/v1/wallets/{uuid}/ — получить баланс кошелька;
+
+POST /api/v1/wallets/{uuid}/operation/ — выполнить операцию (депозит/снятие).
 
 Пример тела для операции:
 ```
